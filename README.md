@@ -15,3 +15,13 @@ Page content stays in the document. Styles and bundled images are served from as
 ## Verification
 
 Open the page through the local server and check the layout at desktop and mobile widths.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+O link **Ver planos** leva à comparação das assinaturas. Observe como a frequência muda o preço mensal e os itens do kit.
+
+**1. Apresentação do clube e comparação dos três planos**
+
+![Apresentação do clube e comparação dos três planos](docs/fluxo/1.png)
+<!-- /fluxo -->

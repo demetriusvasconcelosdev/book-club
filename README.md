@@ -24,4 +24,8 @@ O link **Ver planos** leva à comparação das assinaturas. Observe como a frequ
 **1. Apresentação do clube e comparação dos três planos**
 
 ![Apresentação do clube e comparação dos três planos](docs/fluxo/1.png)
+
+**2. Comparação de planos após usar o atalho no celular**
+
+<img src="docs/fluxo/2.png" width="390" alt="Comparação de planos após usar o atalho no celular">
 <!-- /fluxo -->
